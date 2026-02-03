@@ -5,19 +5,22 @@ import 'package:get/get.dart';
 import 'auth_controller.dart';
 
 class LoginScreen extends StatelessWidget {
+  LoginScreen({super.key});
   final AuthController controller = Get.arguments;
   @override
   Widget build(BuildContext context) {
     return Stack(
       children: [
-        GradientBackground(),
+        GradientBackground(
+          colors: const [Colors.white, Colors.white],
+        ),
         Scaffold(
           backgroundColor: Colors.transparent,
           appBar: CommonWidget.appBar(
             context,
             'Sign In',
             Icons.arrow_back,
-            Colors.white,
+            Colors.black,
           ),
           body: Container(
             alignment: Alignment.center,
@@ -37,17 +40,14 @@ class LoginScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             InputField(
-              controller: controller.loginEmailController,
+              controller: controller.loginUsernameController,
               keyboardType: TextInputType.text,
-              labelText: 'Email address',
-              placeholder: 'Enter Email Address',
+              labelText: 'Username',
+              placeholder: 'Enter Username',
+              color: hexToColor('#5B5B5B'),
               validator: (value) {
-                if (!Regex.isEmail(value!)) {
-                  return 'Email format error.';
-                }
-
-                if (value.isEmpty) {
-                  return 'Email is required.';
+                if (value!.isEmpty) {
+                  return 'Username is required.';
                 }
                 return null;
               },
@@ -59,6 +59,7 @@ class LoginScreen extends StatelessWidget {
               labelText: 'Password',
               placeholder: 'Enter Password',
               password: true,
+              color: hexToColor('#5B5B5B'),
               validator: (value) {
                 if (value!.isEmpty) {
                   return 'Password is required.';

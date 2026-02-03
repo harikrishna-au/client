@@ -9,6 +9,7 @@ class ColorConstants {
   static Color lightGray = Color(0xFFF6F6F6);
   static Color darkGray = Color(0xFF9F9F9F);
   static Color black = Color(0xFF000000);
+  static Color primaryAppColor = hexToColor('#007AFF');
   static Color white = Color(0xFFFFFFFF);
 }
 

@@ -10,13 +10,16 @@ class GradientBackground extends StatelessWidget {
   final bool needTopSafeArea;
   final bool needTopRadius;
 
-  GradientBackground({
-    Key? key,
+  final List<Color>? colors;
+
+  const GradientBackground({
+    super.key,
     this.needWave = true,
     this.needTopSafeArea = true,
     this.needTopRadius = false,
     this.child,
-  }) : super(key: key);
+    this.colors,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -45,10 +48,11 @@ class GradientBackground extends StatelessWidget {
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
               stops: [0.1, 0.9],
-              colors: [
-                hexToColor('#405FA3'),
-                hexToColor('#1ED69D'),
-              ],
+              colors: colors ??
+                  [
+                    hexToColor('#405FA3'),
+                    hexToColor('#1ED69D'),
+                  ],
             ),
           ),
           child: child,

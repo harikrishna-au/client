@@ -53,13 +53,13 @@ class AuthScreen extends GetView<AuthController> {
             Get.toNamed(Routes.AUTH + Routes.LOGIN, arguments: controller);
           },
         ),
-        SizedBox(height: 20.0),
-        BorderButton(
-          text: 'Sign Up',
-          onPressed: () {
-            Get.toNamed(Routes.AUTH + Routes.REGISTER, arguments: controller);
-          },
-        ),
+        // SizedBox(height: 20.0),
+        // BorderButton(
+        //   text: 'Sign Up',
+        //   onPressed: () {
+        //     Get.toNamed(Routes.AUTH + Routes.REGISTER, arguments: controller);
+        //   },
+        // ),
         SizedBox(height: 62.0),
         Text(
           'This is a demo only used for test.',

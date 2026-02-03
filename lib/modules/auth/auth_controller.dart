@@ -10,15 +10,9 @@ class AuthController extends GetxController {
   final ApiRepository apiRepository;
   AuthController({required this.apiRepository});
 
-  final GlobalKey<FormState> registerFormKey = GlobalKey<FormState>();
-  final registerEmailController = TextEditingController();
-  final registerPasswordController = TextEditingController();
-  final registerConfirmPasswordController = TextEditingController();
-  bool registerTermsChecked = false;
-
   final GlobalKey<FormState> loginFormKey = GlobalKey<FormState>();
-  final loginEmailController = TextEditingController();
-  final loginPasswordController = TextEditingController();
+  final loginUsernameController = TextEditingController(text: 'admin');
+  final loginPasswordController = TextEditingController(text: 'admin');
 
   @override
   void onInit() {
@@ -30,43 +24,30 @@ class AuthController extends GetxController {
     super.onReady();
   }
 
-  void register(BuildContext context) async {
-    AppFocus.unfocus(context);
-    if (registerFormKey.currentState!.validate()) {
-      if (!registerTermsChecked) {
-        CommonWidget.toast('Please check the terms first.');
-        return;
-      }
-
-      final res = await apiRepository.register(
-        RegisterRequest(
-          email: registerEmailController.text,
-          password: registerPasswordController.text,
-        ),
-      );
-
-      final prefs = Get.find<SharedPreferences>();
-      if (res!.token.isNotEmpty) {
-        prefs.setString(StorageConstants.token, res.token);
-        print('Go to Home screen>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>');
-      }
-    }
-  }
-
   void login(BuildContext context) async {
     AppFocus.unfocus(context);
     if (loginFormKey.currentState!.validate()) {
       final res = await apiRepository.login(
         LoginRequest(
-          email: loginEmailController.text,
+          username: loginUsernameController.text,
           password: loginPasswordController.text,
         ),
       );
 
       final prefs = Get.find<SharedPreferences>();
-      if (res!.token.isNotEmpty) {
+      if (res != null && res.token.isNotEmpty) {
         prefs.setString(StorageConstants.token, res.token);
-        Get.toNamed(Routes.HOME);
+
+        // Save user to Hive
+        // var box = await Hive.openBox<BusinessUser>('currentUser');
+        // await box.put('user', res.user);
+
+        // Role based navigation
+        if (res.user.role == UserRole.admin) {
+          Get.offAllNamed(Routes.HOME); // TODO: Redirect to Admin Dashboard
+        } else {
+          Get.offAllNamed(Routes.HOME); // TODO: Redirect to Staff Dashboard
+        }
       }
     }
   }
@@ -74,12 +55,7 @@ class AuthController extends GetxController {
   @override
   void onClose() {
     super.onClose();
-
-    registerEmailController.dispose();
-    registerPasswordController.dispose();
-    registerConfirmPasswordController.dispose();
-
-    loginEmailController.dispose();
+    loginUsernameController.dispose();
     loginPasswordController.dispose();
   }
 }
