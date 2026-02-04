@@ -1,0 +1,45 @@
+Analyzing client...                                             
+
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/config/theme/app_colors.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/core/constants/app_constants.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/core/utils/currency_formatter.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/core/utils/date_formatter.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/core/utils/validators.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/data/mock/mock_clients.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/data/mock/mock_dashboard.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/data/mock/mock_orders.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/data/mock/mock_products.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/data/mock/mock_services.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/data/mock/mock_users.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • docs/flutter-billing-app/lib/data/repositories/order_repository.dart:1:1 • dangling_library_doc_comments
+   info • Statements in an if should be enclosed in a block • lib/core/utils/validators.dart:12:7 • curly_braces_in_flow_control_structures
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/auth/login_screen.dart:193:21 • prefer_const_constructors
+   info • 'scale' is deprecated and shouldn't be used. Use scaleByVector3, scaleByVector4, or scaleByDouble instead • lib/presentation/screens/auth/login_screen.dart:285:38 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/catalogue/manage_item_screen.dart:105:23 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/catalogue/manage_item_screen.dart:206:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/catalogue/manage_item_screen.dart:290:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/catalogue/widgets/catalogue_item_card.dart:32:33 • deprecated_member_use
+   info • The local variable '_itemIcons' starts with an underscore • lib/presentation/screens/dashboard/dashboard_screen.dart:32:11 • no_leading_underscores_for_local_identifiers
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:35:18 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:36:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:40:18 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:41:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:45:18 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:46:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:126:34 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:134:34 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/dashboard_screen.dart:249:15 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/dashboard/widgets/revenue_chart_card.dart:27:33 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/dashboard/widgets/revenue_chart_card.dart:41:25 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/presentation/screens/dashboard/widgets/revenue_chart_card.dart:44:25 • prefer_const_literals_to_create_immutables
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/dashboard/widgets/revenue_chart_card.dart:138:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/dashboard/widgets/revenue_chart_card.dart:139:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/dashboard/widgets/stat_card.dart:31:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/dashboard/widgets/top_selling_item_tile.dart:35:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/orders/orders_screen.dart:60:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/orders/orders_screen.dart:78:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/orders/orders_screen.dart:207:40 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/presentation/screens/orders/orders_screen.dart:214:9 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/orders/orders_screen.dart:214:23 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/orders/widgets/order_card.dart:50:33 • deprecated_member_use
+
